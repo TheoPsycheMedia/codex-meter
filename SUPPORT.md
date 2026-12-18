@@ -1,5 +1,7 @@
 # Support
 
+For product support, email [support@theopsychemedia.com](mailto:support@theopsychemedia.com?subject=Codex%20Meter%20support).
+
 Codex Meter is an open-source local utility.
 
 ## Before Opening An Issue
